@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GraphicsViewTapGestureRecognizer.MainPage"
+			 xmlns:local="clr-namespace:GraphicsViewTapGestureRecognizer"
+			 x:DataType="local:MainPage" Title="Main Page">
+
+	<Grid BackgroundColor="White">
+		<VerticalStackLayout>
+			<GraphicsView Drawable="{Binding CircularGraphicsView}" WidthRequest="100" HeightRequest="100" Margin="0,0,1,0">
+				<GraphicsView.GestureRecognizers>
+					<TapGestureRecognizer Tapped="CircularGraphicsView_Tapped" NumberOfTapsRequired="1" />
+				</GraphicsView.GestureRecognizers>
+			</GraphicsView>
+		</VerticalStackLayout>
+	</Grid>
+
+</ContentPage>
